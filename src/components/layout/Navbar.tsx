@@ -109,9 +109,15 @@ export default function Navbar({
           <div className="px-5 sm:px-8 py-3.5 flex items-center justify-between relative z-20">
             {/* Logo Branding */}
             <Link href="/" className="flex items-center gap-2.5 group shrink-0">
-              <div className="w-9 h-9 rounded-xl bg-[#faf2e6] border border-[#eedecb] flex items-center justify-center text-[#7a3e1e] group-hover:scale-105 transition-transform shadow-2xs">
+              <div
+                className="w-9 h-9 rounded-xl bg-[#faf2e6] border border-[#eedecb] flex items-center justify-center text-[#7a3e1e] group-hover:scale-105 transition-transform shadow-2xs shrink-0"
+                style={{ width: '36px', height: '36px', minWidth: '36px', minHeight: '36px' }}
+              >
                 <svg
                   className="w-5 h-5 text-[#7a3e1e]"
+                  width="20"
+                  height="20"
+                  style={{ width: '20px', height: '20px', minWidth: '20px', minHeight: '20px' }}
                   fill="none"
                   stroke="currentColor"
                   strokeLinecap="round"
